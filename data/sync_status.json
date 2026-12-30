@@ -1,0 +1,61 @@
+{
+  "synced_at_utc": "2026-12-30T05:49:21Z",
+  "weekly_archive_created": false,
+  "archived_files": [],
+  "files": {
+    "models.json": {
+      "ok": true,
+      "bytes": 998034,
+      "http_status": 200,
+      "required": true
+    },
+    "rankings_daily.json": {
+      "ok": true,
+      "bytes": 158541,
+      "http_status": 200,
+      "required": true
+    },
+    "rankings_weekly.json": {
+      "ok": true,
+      "bytes": 26755,
+      "http_status": 200,
+      "required": true
+    },
+    "app_rankings_popular.json": {
+      "ok": true,
+      "bytes": 5651,
+      "http_status": 200,
+      "required": true
+    },
+    "session_cost.json": {
+      "ok": true,
+      "bytes": 16689,
+      "http_status": 200,
+      "required": true
+    },
+    "rankings_programming.json": {
+      "ok": true,
+      "bytes": 26694,
+      "http_status": 200,
+      "required": false
+    },
+    "app_rankings_trending.json": {
+      "ok": true,
+      "bytes": 5707,
+      "http_status": 200,
+      "required": false
+    },
+    "app_rankings_coding.json": {
+      "ok": true,
+      "bytes": 5454,
+      "http_status": 200,
+      "required": false
+    },
+    "app_rankings_cli.json": {
+      "ok": true,
+      "bytes": 5424,
+      "http_status": 200,
+      "required": false
+    }
+  }
+}
