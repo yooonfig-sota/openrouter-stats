@@ -2,8 +2,8 @@ name: Sync OpenRouter Stats
 
 on:
   schedule:
-    # Daily at 22:30 UTC (07:30 KST)
-    - cron: "30 22 * * *"
+    # Daily at 22:17 UTC (07:17 KST)
+    - cron: "17 22 * * *"
   workflow_dispatch:
 
 permissions:
