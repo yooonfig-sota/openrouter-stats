@@ -1,29 +1,29 @@
 {
-  "synced_at_utc": "2027-01-01T02:47:57Z",
+  "synced_at_utc": "2027-01-02T02:43:07Z",
   "weekly_archive_created": false,
   "archived_files": [],
   "files": {
     "models.json": {
       "ok": true,
-      "bytes": 997057,
+      "bytes": 999079,
       "http_status": 200,
       "required": true
     },
     "rankings_daily.json": {
       "ok": true,
-      "bytes": 158541,
+      "bytes": 158552,
       "http_status": 200,
       "required": true
     },
     "rankings_weekly.json": {
       "ok": true,
-      "bytes": 21450,
+      "bytes": 21451,
       "http_status": 200,
       "required": true
     },
     "app_rankings_popular.json": {
       "ok": true,
-      "bytes": 5658,
+      "bytes": 5673,
       "http_status": 200,
       "required": true
     },
@@ -35,13 +35,13 @@
     },
     "rankings_programming.json": {
       "ok": true,
-      "bytes": 26660,
+      "bytes": 26671,
       "http_status": 200,
       "required": false
     },
     "app_rankings_trending.json": {
       "ok": true,
-      "bytes": 5706,
+      "bytes": 5697,
       "http_status": 200,
       "required": false
     },
@@ -59,7 +59,7 @@
     },
     "task_categories_weekly.json": {
       "ok": true,
-      "bytes": 31965,
+      "bytes": 31977,
       "http_status": 200,
       "required": true,
       "source": "classifications/task?window=7d"
